@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+<link rel="stylesheet" href="{{ '/site.css' | relative_url }}">
+{% if page.search %}<script defer src="{{ '/site.js' | relative_url }}"></script>{% endif %}
+</head>
+<body>
+<header><nav aria-label="网站导航">
+<a href="{{ '/' | relative_url }}">AI 工具速查库</a>
+<a href="{{ '/AGENTS.html' | relative_url }}">收录规则</a>
+</nav></header>
+<main>
+{% if page.search %}
+<label class="search-label" for="pain-search">搜索痛点或工具</label>
+<input id="pain-search" type="search" placeholder="例如：前端" autocomplete="off">
+<div class="category-nav" aria-label="分类导航">
+<a href="#frontend">frontend</a> · <a href="#ai-skills">ai-skills</a> ·
+<a href="#cli-workflow">cli-workflow</a> · <a href="#devops-debug">devops-debug</a>
+</div>
+<p id="search-status" role="status"></p>
+{{ content | replace: '.md"', '.html"' }}
+{% else %}
+{{ content }}
+{% endif %}
+</main>
+</body>
+</html>
