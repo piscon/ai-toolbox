@@ -1,0 +1,14 @@
+title: AI 工具速查库
+lang: zh-CN
+plugins:
+  - jekyll-optional-front-matter
+exclude:
+  - README.md
+  - docs
+  - build.ps1
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
