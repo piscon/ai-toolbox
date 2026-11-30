@@ -2,7 +2,7 @@
 
 ## 元数据
 
-[按项目安装] · [Chrome 官方文档](https://developer.chrome.com/docs/modern-web-guidance/get-started)
+[按项目安装] | 作者：@GoogleChrome | 仓库更新：2026-11 | [Chrome 官方文档](https://developer.chrome.com/docs/modern-web-guidance/get-started)
 
 ## 什么时候用
 
